@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="si">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A/L Physics Lessons - පාඩම් 11</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Sinhala:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="badge">A/L Physics</span>
+                <h2>උසස් පෙළ භෞතික විද්‍යාව</h2>
+            </div>
+            <nav>
+                <a href="index.html">Dashboard</a>
+                <a href="lessons.html" class="active">11 Lessons (පාඩම් 11)</a>
+                <a href="pastpapers.html">Past Papers (1980-2026)</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="page-header">
+            <h1>පාඩම් මාලාව (11 Lessons)</h1>
+            <p>ඔබට අවශ්‍ය පාඩම් වෙන් වෙන් වශයෙන් තෝරාගෙන අධ්‍යයනය කළ හැක.</p>
+        </div>
+
+        <div class="lessons-list">
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 01</span>
+                    <h3>ඒකක හා මාන (Units and Dimensions)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,000</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 1: ඒකක හා මාන', 1000)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 02</span>
+                    <h3>යාන්ත්‍ර විද්‍යාව (Mechanics)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 2: යාන්ත්‍ර විද්‍යාව', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item multipart">
+                <div class="lesson-info">
+                    <span class="num">Lesson 03</span>
+                    <h3>දෝලන හා තරංග (Oscillations and Waves)</h3>
+                    <div class="sub-parts">
+                        <div class="sub-part">
+                            <span>Part I: දෝලන (Oscillations)</span>
+                            <span class="sub-price">Rs. 1,500</span>
+                            <button class="btn btn-xs" onclick="enroll('Lesson 3 Part I: දෝලන', 1500)">Buy Part I</button>
+                        </div>
+                        <div class="sub-part">
+                            <span>Part II: ආලෝකය (Light)</span>
+                            <span class="sub-price">Rs. 1,000</span>
+                            <button class="btn btn-xs" onclick="enroll('Lesson 3 Part II: ආලෝකය', 1000)">Buy Part II</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 04</span>
+                    <h3>තාපය (Thermal Physics)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 4: තාපය', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 05</span>
+                    <h3>ගුරුත්ව ක්ෂේත්‍ර (Gravitational Fields)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 5: ගුරුත්ව ක්ෂේත්‍ර', 500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 06</span>
+                    <h3>විද්‍යුත් ක්ෂේත්‍ර (Electrostatic Fields)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 6: විද්‍යුත් ක්ෂේත්‍ර', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 07</span>
+                    <h3>චුම්භක ක්ෂේත්‍ර (Magnetic Fields)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 7: චුම්භක ක්ෂේත්‍ර', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 08</span>
+                    <h3>ධාරා විද්‍යුතය (Current Electricity)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 8: ධාරා විද්‍යුතය', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 09</span>
+                    <h3>ඉලෙක්ට්‍රෝන (Electronics)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 9: ඉලෙක්ට්‍රෝන', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 10</span>
+                    <h3>පදාර්ථයේ යාන්ත්‍රික ගුණ (Mechanical Properties of Matter)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 10: පදාර්ථයේ යාන්ත්‍රික ගුණ', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+
+            <div class="lesson-item">
+                <div class="lesson-info">
+                    <span class="num">Lesson 11</span>
+                    <h3>පදාර්ථ හා විකිරණ (Matter and Radiation)</h3>
+                </div>
+                <div class="lesson-price">
+                    <span class="price">Rs. 1,500</span>
+                    <button class="btn btn-sm" onclick="enroll('Lesson 11: පදාර්ථ හා විකිරණ', 1500)">ලියාපදිංචි වන්න</button>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Sri Lanka A/L Physics Hub. All rights reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
