@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#08111f">
+  <title>PhysicsBank — Practice. Learn. Win.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav-wrap">
+    <nav class="nav container">
+      <a class="brand" href="#" aria-label="PhysicsBank home">
+        <span class="brand-mark"><span>φ</span></span>
+        <span>Physics<span>Bank</span></span>
+      </a>
+      <div class="nav-links">
+        <a class="active" href="#questions">Questions</a>
+        <a href="#topics">Topics</a>
+        <a href="#practice">Practice</a>
+      </div>
+      <button class="profile" type="button" aria-label="Profile">S</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div>
+        <p class="eyebrow"><span></span> DO AND WIN</p>
+        <h1>Master physics,<br><em>one question</em> at a time.</h1>
+      </div>
+      <div class="hero-actions">
+        <div class="streak"><span class="flame">◆</span><strong id="streakCount">7</strong><small>day streak</small></div>
+        <button id="randomButton" class="primary-button"><span>⚡</span> Random challenge</button>
+      </div>
+    </section>
+
+    <section class="stats container" id="topics">
+      <article><strong id="totalCount">24</strong><span>Questions</span></article>
+      <article><strong>8</strong><span>Topics</span></article>
+      <article><strong id="solvedCount">5</strong><span>Solved</span></article>
+      <article><strong id="accuracyCount">78%</strong><span>Accuracy</span></article>
+    </section>
+
+    <section class="workspace container" id="questions">
+      <aside class="filters">
+        <div class="filter-heading"><h2>Filter by topic</h2><button id="clearFilters" type="button">Clear</button></div>
+        <div id="topicFilters" class="topic-list"></div>
+      </aside>
+
+      <div class="question-area">
+        <div class="toolbar">
+          <label class="search"><span>⌕</span><input id="searchInput" type="search" placeholder="Search questions..."></label>
+          <div class="difficulty-tabs" aria-label="Difficulty">
+            <button class="active" data-difficulty="All">All</button>
+            <button data-difficulty="Easy">Easy</button>
+            <button data-difficulty="Medium">Medium</button>
+            <button data-difficulty="Hard">Hard</button>
+          </div>
+        </div>
+        <div id="questionList" class="question-list"></div>
+      </div>
+    </section>
+
+    <section class="cta container" id="practice">
+      <div class="orbit" aria-hidden="true"><span>m</span><i></i></div>
+      <div><p>DAILY PRACTICE</p><h2>Ready for 10 focused minutes?</h2></div>
+      <button id="startQuiz" class="secondary-button">Start a quiz <span>→</span></button>
+    </section>
+  </main>
+
+  <dialog id="quizModal">
+    <form method="dialog" class="quiz-card">
+      <div class="quiz-top"><span id="quizCounter">Question 1 of 10</span><button value="cancel" aria-label="Close">×</button></div>
+      <div class="progress"><span id="quizProgress"></span></div>
+      <p id="quizTopic" class="quiz-topic"></p>
+      <h2 id="quizQuestion"></h2>
+      <div id="quizOptions" class="quiz-options"></div>
+      <div id="quizFeedback" class="quiz-feedback"></div>
+      <button id="nextQuestion" class="primary-button" type="button" disabled>Next question</button>
+    </form>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
